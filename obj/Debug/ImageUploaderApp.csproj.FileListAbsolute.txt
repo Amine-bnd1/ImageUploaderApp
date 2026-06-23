@@ -1,0 +1,10 @@
+C:\Users\Amine\source\repos\ImageUploaderApp\obj\Debug\ImageUploaderApp.csproj.AssemblyReference.cache
+C:\Users\Amine\source\repos\ImageUploaderApp\obj\Debug\ImageUploaderApp.frmPictureBox.resources
+C:\Users\Amine\source\repos\ImageUploaderApp\obj\Debug\ImageUploaderApp.Properties.Resources.resources
+C:\Users\Amine\source\repos\ImageUploaderApp\obj\Debug\ImageUploaderApp.csproj.GenerateResource.cache
+C:\Users\Amine\source\repos\ImageUploaderApp\obj\Debug\ImageUploaderApp.csproj.CoreCompileInputs.cache
+C:\Users\Amine\source\repos\ImageUploaderApp\bin\Debug\ImageUploaderApp.exe.config
+C:\Users\Amine\source\repos\ImageUploaderApp\bin\Debug\ImageUploaderApp.exe
+C:\Users\Amine\source\repos\ImageUploaderApp\bin\Debug\ImageUploaderApp.pdb
+C:\Users\Amine\source\repos\ImageUploaderApp\obj\Debug\ImageUploaderApp.exe
+C:\Users\Amine\source\repos\ImageUploaderApp\obj\Debug\ImageUploaderApp.pdb
